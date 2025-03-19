@@ -5,8 +5,8 @@
   "main": "app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node app.js",
-    "build": "npm install"
+    "start": "node init && node app.js",
+    "build": "node init && npm install"
   },
   "keywords": [],
   "author": "",
